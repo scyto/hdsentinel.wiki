@@ -18,7 +18,7 @@ You will now be shown the permissions table for this folder.
 You need to make sure it is accessible by the windows user on the windows machine where you run HDSentinel
 It is beyond the scope of this how-to for detail on how to do that, i assume you already have shared folders in your environment
 
-## Download scyto/hdsentinel:latest Image
+## Download scyto/sentinel:latest Image
 1. Start the docker app
 2. select registry
 3. use search box to find the following
