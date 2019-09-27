@@ -1,6 +1,6 @@
 It is beyond the scope of how to install docker on your Linux platform.
 
-Generally if you are on a debian or ubuntu system the command `$ apt update \ && apt install docker` is enough to get you started.
+Generally if you are on a debian or ubuntu system the command `$ apt update \ && apt install docker.io` is enough to get you started.
 
 If you need more details or have a complex setup please see [Office Debian Docker Instructions](https://docs.docker.com/install/linux/docker-ce/debian/) or one of the many tutorials easily found on the interwebs.
 
