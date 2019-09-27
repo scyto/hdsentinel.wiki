@@ -8,7 +8,7 @@ Once you have docker installed you will need:
 1.  create a directory to store the report in, eg:
 `$ sudo mkdir /etc/hdsentinel`
 2. create you docker container with the following command line:
-`$ sudo docker run -v /:/etc/hdsentinel:rw  scyto/sentinel`
+`$ sudo docker run --privileged -v /:/etc/hdsentinel:rw  scyto/sentinel`
 
 Your container should now be running, wait 10 to 15 mins for the first report to show up in the /hdsentinel directory.  You can open these in your web browser on your host to see the reports.
 
